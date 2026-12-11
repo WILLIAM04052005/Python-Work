@@ -41,6 +41,13 @@ thislist = ["apple", "banana", "cherry"]
 del thislist[0]
 print(thislist)
 
+#copying a list
+thislist = ["apple", "banana", "cherry"]
+mylist = thislist.copy()
+print(mylist)
+
+
+
 my_list = [1, 2, 3]
 my_list.append(4)
 print(my_list)  # Output: [1, 2, 3, 4]
