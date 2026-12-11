@@ -56,6 +56,11 @@ print(thistuple[2:5])
 thistuple = ("apple", "banana", "cherry", "orange", "kiwi", "melon", "mango")
 print(thistuple[:4])
 
+#sets
+thisset = {"apple", "banana", "cherry"}
+print(thisset)
+print(len(thisset))
+
 
 
 my_list = [1, 2, 3]
