@@ -121,3 +121,10 @@ print(my_list2)
 #set comprehension
 my_set = {num for num in range(10) if num % 2 == 0}
 print(my_set)
+
+my_dict = {num: num ** 2 for num in range(5)}
+print(my_dict)
+
+simple_dict = {'a': 1, 'b': 2, 'c': 3}
+my_dict2 = {key: value**2 for key, value in simple_dict.items()}
+print(my_dict2)
