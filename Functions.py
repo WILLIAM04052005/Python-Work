@@ -95,3 +95,10 @@ map_result = list(map(lambda x: x * 2, numbers))
 filter_result = list(filter(lambda x: x % 2 == 0, numbers))
 print("Map result:", map_result)
 print("Filter result:", filter_result)
+
+#zip function
+list1 = [1, 2, 3]
+list2 = ['a', 'b', 'c']
+zipped = list(zip(list1, list2))
+print("Zipped result:", zipped)
+
