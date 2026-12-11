@@ -14,6 +14,10 @@ thislist = ["apple", "banana", "cherry"]
 thislist[1] = "blackcurrant"
 print(thislist)
 
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "mango"]
+thislist[1:3] = ["blackcurrant", "watermelon"]
+print(thislist)
+
 # Append to the end of the list
 my_list = [1, 2, 3]
 my_list.append(4)
