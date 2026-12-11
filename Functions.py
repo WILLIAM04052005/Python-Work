@@ -110,3 +110,10 @@ def accaumulator(x, y):
     return x + y
 reduce_result = reduce(accaumulator, numbers, 0)
 print("Reduce result:", reduce_result)
+
+#list comprehension
+my_list = [char for char in 'hello']
+print(my_list)
+
+my_list2 = [num for num in range(10) if num % 2 == 0]
+print(my_list2)
