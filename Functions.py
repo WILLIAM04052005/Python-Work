@@ -8,3 +8,9 @@ def add_numbers(a, b):
 
 result = add_numbers(5, 3)
 print(f"The sum is: {result}")
+
+#Parameters and Arguments
+def greet_person(name):
+    print(f"Hello, {name}!")
+greet_person("Alice")
+greet_person("Bob")
