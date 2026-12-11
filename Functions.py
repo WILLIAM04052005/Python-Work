@@ -61,8 +61,23 @@ print(is_even(5))  # Output: False
 
 #cleaning up the code
 def is_even(num):
- if num % 2 == 0:
+  if num % 2 == 0:
     return True
- else:
-    return False
- print(is_even(4)) 
+  else:
+    return False    
+print(is_even(4)) 
+
+#Non local keyword
+def outer_function():
+    x = "local"
+    def inner_function():
+        nonlocal x
+        x = "nonlocal"
+        print("Inner:", x)
+    inner_function()
+    print("Outer:", x)
+
+def multiply_by_two(list_of_numbers):
+    return [num * 2 for num in list_of_numbers]
+new_list = multiply_by_two([1, 2, 3, 4, 5])
+print(new_list)
