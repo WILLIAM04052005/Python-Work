@@ -31,3 +31,14 @@ def super_function(*args):
         print(args)
         return sum(args)
 print(super_function(1, 2, 3, 4, 5))  # Output: 15
+
+def highest_even_number(*args):
+    even_numbers = [num for num in args if num % 2 == 0]
+    if even_numbers:
+        return max(even_numbers)
+    else:
+        return None
+
+print(highest_even_number(1, 2, 3, 4, 5))  
+print(highest_even_number(1, 3, 5)) 
+
