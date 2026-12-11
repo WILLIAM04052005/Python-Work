@@ -61,7 +61,14 @@ thisset = {"apple", "banana", "cherry"}
 print(thisset)
 print(len(thisset))
 
-
+#dictionaries
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+print(thisdict)
+print(thisdict["brand"])
 
 my_list = [1, 2, 3]
 my_list.append(4)
