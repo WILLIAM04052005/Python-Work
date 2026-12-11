@@ -1,3 +1,11 @@
+#Lists in Python
+thislist = ["apple", "banana", "cherry", "apple", "cherry"]
+print(thislist)
+
+#length of the list
+print(len(thislist)) 
+print(thislist[1])
+
 # Append to the end of the list
 my_list = [1, 2, 3]
 my_list.append(4)
