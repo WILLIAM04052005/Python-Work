@@ -10,3 +10,4 @@ password_length = len(password)  # Get the length of the password
 hidden_password = '*' * password_length  # Create a hidden version of the password
 print(f"Username: {username}")
 print(f"Password: {hidden_password}")  # Display the hidden password
+

@@ -137,3 +137,4 @@ print(unique_list)  # Output: [1, 2, 3, 4, 5]
 
 duplicatas = [x for x in some_list if some_list.count(x) > 1]
 print(duplicatas)  # Output: [2, 4]
+
