@@ -36,6 +36,10 @@ print(thislist)
 thislist.pop(1) # removes the item at index 1 and just pop rmoves the last item if no index is specified
 print(thislist)
 
+#Deleting an item from a list
+thislist = ["apple", "banana", "cherry"]
+del thislist[0]
+print(thislist)
 
 my_list = [1, 2, 3]
 my_list.append(4)
