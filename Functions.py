@@ -128,3 +128,12 @@ print(my_dict)
 simple_dict = {'a': 1, 'b': 2, 'c': 3}
 my_dict2 = {key: value**2 for key, value in simple_dict.items()}
 print(my_dict2)
+
+#duplicates
+some_list = [1, 2, 2, 3, 4, 4, 5]
+# Using set to remove duplicates    
+unique_list = list(set(some_list))
+print(unique_list)  # Output: [1, 2, 3, 4, 5]
+
+duplicatas = [x for x in some_list if some_list.count(x) > 1]
+print(duplicatas)  # Output: [2, 4]
