@@ -20,7 +20,16 @@ num = 6
 x = "WEEKEND!" if num > 5 else "Workday"
 print(x)
 
+#comparison Operators
+x = 5
+y = 3
 
+print(x == y)
+print(x != y)
+print(x > y)
+print(x < y)
+print(x >= y)
+print(x <= y)
 
 
 
