@@ -4,7 +4,15 @@ print(thislist)
 
 #length of the list
 print(len(thislist)) 
-print(thislist[1])
+print(thislist[1]) # gives the value at index 1
+print(thislist[-1]) # gives the value at the last index
+print(thislist[:4]) # the value index 4 is not included in the output
+print(thislist[2:]) 
+
+# changing values in a list
+thislist = ["apple", "banana", "cherry"]
+thislist[1] = "blackcurrant"
+print(thislist)
 
 # Append to the end of the list
 my_list = [1, 2, 3]
