@@ -117,3 +117,7 @@ print(my_list)
 
 my_list2 = [num for num in range(10) if num % 2 == 0]
 print(my_list2)
+
+#set comprehension
+my_set = {num for num in range(10) if num % 2 == 0}
+print(my_set)
