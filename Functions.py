@@ -102,3 +102,11 @@ list2 = ['a', 'b', 'c']
 zipped = list(zip(list1, list2))
 print("Zipped result:", zipped)
 
+#reduce function
+from functools import reduce
+numbers = [1, 2, 3, 4, 5]
+def accaumulator(x, y):
+    print(x,y)
+    return x + y
+reduce_result = reduce(accaumulator, numbers, 0)
+print("Reduce result:", reduce_result)
