@@ -25,6 +25,15 @@ for item in my_list:
     print(counter)
     print(f"Current sum: {counter}")
 
+#loops list
+thislist = ["apple", "banana", "cherry"]
+for x in thislist:
+  print(x)
+
+thislist = ["apple", "banana", "cherry"]
+for i in range(len(thislist)):
+  print(thislist[i])
+
 #Range Function
 for n in range(0, 100):
     print(n) # Output: 0 to 99
