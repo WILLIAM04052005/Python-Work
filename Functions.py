@@ -14,3 +14,8 @@ def greet_person(name):
     print(f"Hello, {name}!")
 greet_person("Alice")
 greet_person("Bob")
+
+def say_hello(name, greeting="Hello"):
+    print(f"{greeting}, {name}!")
+say_hello("Alice")  # Uses default greeting
+say_hello("Bob", "Hi")  # Uses custom greeting
