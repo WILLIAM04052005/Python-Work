@@ -48,3 +48,13 @@ def count():
     global total  # Declare total as global to modify it
     total += 1
     print(f"Current total: {total}")
+
+#clean code
+def is_even(num):
+    """Check if a number is even."""
+    if num % 2 == 0:
+        return True
+    elif num % 2 != 0:
+        return False
+print(is_even(4))  # Output: True
+print(is_even(5))  # Output: False
