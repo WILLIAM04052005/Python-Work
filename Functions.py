@@ -81,3 +81,10 @@ def multiply_by_two(list_of_numbers):
     return [num * 2 for num in list_of_numbers]
 new_list = multiply_by_two([1, 2, 3, 4, 5])
 print(new_list)
+
+def multiply_by_two(list_of_numbers):
+    new_list = []
+    for num in list_of_numbers:
+        new_list.append(num * 2)
+    return new_list
+print(multiply_by_two([1, 2, 3, 4, 5]))
