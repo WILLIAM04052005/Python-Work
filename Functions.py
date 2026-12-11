@@ -19,3 +19,10 @@ def say_hello(name, greeting="Hello"):
     print(f"{greeting}, {name}!")
 say_hello("Alice")  # Uses default greeting
 say_hello("Bob", "Hi")  # Uses custom greeting
+
+#Arguments and Keyword Arguments
+def display_info(name, age):
+    print(f"Name: {name}, Age: {age}")
+
+display_info("Alice", 30)
+display_info("Bob", 25)
