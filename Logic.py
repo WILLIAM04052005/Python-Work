@@ -40,3 +40,10 @@ while i < 5:
     i += 1
 else:
     print("While loop has ended.")
+
+#Break and Continue Statements
+for i in range(6):
+    if i == 5:
+        print("Breaking the loop at i =", i)
+        break
+    print(i)
