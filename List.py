@@ -1,0 +1,40 @@
+# Append to the end of the list
+my_list = [1, 2, 3]
+my_list.append(4)
+print(my_list)  # Output: [1, 2, 3, 4]
+
+New_list = my_list
+print(New_list)  # Output: [1, 2, 3, 4]
+
+my_list.insert(1, 7)  # Insert 7 at index 1
+print(my_list)  # Output: [1, 7, 2, 3, 4]
+
+##removing methods
+my_list.remove(4)  # Remove the first occurrence of 4
+print(my_list)  # Output: [1, 7, 2, 3]
+
+#sorting a list
+basket = ['a', 'b', 'c', 'd', 'e', 'd']
+basket.sort()
+print(basket)  # Output: ['a', 'b', 'c', 'd', 'd', 'e']
+print(basket.count('d'))  # Output: 2
+basket.reverse()
+print(basket)  # Output: ['e', 'd', 'd', 'c', 'b', 'a']
+print("x" in basket)  # Output: False
+print("d" in basket)  # Output: True
+print(set(basket))  # Output: {'e', 'd', 'c', 'b', 'a'}
+
+#common list patterns
+print(list(range(10)))  # Output: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+print(list(range(0, 10 , 2)))  # Output: [0, 2, 4, 6, 8]
+
+#sets
+my_set = {1, 2, 3, 4, 5}
+your_set = {4, 5, 6, 7, 8, 9, 10}
+print(my_set.intersection(your_set))  # Output: {4, 5}
+print(my_set.difference(your_set))  # Output: {1, 2, 3}
+print(my_set.union(your_set))  # Output: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+print(my_set.discard(3))  # Removes 3 from my_set
+print(my_set)  # Output: {1, 2, 4, 5}
+print(my_set.difference_update(your_set))  # Removes elements in your_set from my_set
+print(my_set)  # Output: {1, 2}
