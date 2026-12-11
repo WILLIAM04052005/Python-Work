@@ -42,3 +42,9 @@ def highest_even_number(*args):
 print(highest_even_number(1, 2, 3, 4, 5))  
 print(highest_even_number(1, 3, 5)) 
 
+#global and Local Variables
+total = 0  # Global variable
+def count():
+    global total  # Declare total as global to modify it
+    total += 1
+    print(f"Current total: {total}")
