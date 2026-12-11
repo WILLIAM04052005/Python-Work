@@ -40,5 +40,16 @@ x = 5
 
 print(not(x > 3 and x < 10))
 
+#identity Operators
+x = ["apple", "banana"]
+y = ["apple", "banana"]
+z = x
+
+print(x is z)
+print(x is y)
+print(x == y)
+
+
+
 
 
