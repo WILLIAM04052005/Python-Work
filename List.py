@@ -29,6 +29,10 @@ thislist = ["apple", "banana", "cherry"]
 thislist.append("orange")
 print(thislist)
 
+# removing items from a list
+thislist.remove("banana")
+print(thislist)
+
 my_list = [1, 2, 3]
 my_list.append(4)
 print(my_list)  # Output: [1, 2, 3, 4]
