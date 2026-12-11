@@ -4,3 +4,7 @@ print(a.upper())
 
 a = "Hello, World!"
 print(a.replace("H", "J"))
+
+a = "Hello, World!"
+b = a.split(",")
+print(b)
