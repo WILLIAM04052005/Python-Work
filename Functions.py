@@ -26,3 +26,8 @@ def display_info(name, age):
 
 display_info("Alice", 30)
 display_info("Bob", 25)
+
+def super_function(*args):
+        print(args)
+        return sum(args)
+print(super_function(1, 2, 3, 4, 5))  # Output: 15
