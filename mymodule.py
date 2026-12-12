@@ -30,7 +30,7 @@ print(x)
 print(x.year)
 print(x.strftime("%A"))
 
-#JSON
+#JSON to Python
 import json
 
 # some JSON:
@@ -43,3 +43,28 @@ y = json.loads(x)
 print(y["age"])
 print(y["name"])
 print(y["city"])
+
+#Convert from Python to JSON
+import json
+
+# a Python object (dict):
+x = {
+  "name": "John",
+  "age": 30,
+  "city": "New York"
+}
+
+# convert into JSON:
+y = json.dumps(x)
+
+# the result is a JSON string:
+print(y)
+
+
+import camelcase
+
+c = camelcase.CamelCase()
+
+txt = "hello world"
+
+print(c.hump(txt))
