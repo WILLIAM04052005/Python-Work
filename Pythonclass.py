@@ -4,3 +4,29 @@ class MyClass:
 
 p1 = MyClass()
 print(p1.x)
+
+class MyClass:
+  x = 5
+  y = 9
+
+p1 = MyClass()
+p2 = MyClass()
+p3 = MyClass()
+
+print(p1.x)
+print(p2.x)
+print(p3.y)
+
+# python init methods
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+p1 = Person("Emil", 36)
+p2 = Person("Willi", 26)
+
+print(p1.name)
+print(p1.age)
+print(p2.name)
+print(p2.age)
