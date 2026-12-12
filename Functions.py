@@ -138,3 +138,60 @@ print(unique_list)  # Output: [1, 2, 3, 4, 5]
 duplicatas = [x for x in some_list if some_list.count(x) > 1]
 print(duplicatas)  # Output: [2, 4]
 
+# Scope of Variables
+def myfunc():
+  global x
+  x = 300
+
+myfunc()
+
+print(x)
+
+#ANOTHER EXAMPLE
+x = 300
+
+def myfunc():
+  global x
+  x = 200
+
+myfunc()
+
+print(x)
+
+#Non local Keyword
+def myfunc1():
+  x = "Jane"
+  def myfunc2():
+    nonlocal x
+    x = "hello"
+  myfunc2()
+  return x
+
+print(myfunc1())
+
+#another example
+x = "global"
+
+def outer():
+  x = "enclosing"
+  def inner():
+    x = "local"
+    print("Inner:", x)
+  inner()
+  print("Outer:", x)
+
+outer()
+print("Global:", x)
+
+#Lambda Functions
+square = lambda x: x ** 2
+print(square(5)) 
+
+# Using lambda with map
+numbers = [1, 2, 3, 4, 5]
+squared_numbers = list(map(lambda x: x ** 2, numbers))
+print(squared_numbers)  # Output: [1, 4, 9, 16, 25]
+
+# Using lambda with filter
+even_numbers = list(filter(lambda x: x % 2 == 0, numbers))
+print(even_numbers)  # Output: [2, 4]
