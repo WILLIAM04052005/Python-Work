@@ -11,3 +11,10 @@ hidden_password = '*' * password_length  # Create a hidden version of the passwo
 print(f"Username: {username}")
 print(f"Password: {hidden_password}")  # Display the hidden password
 
+#input function
+name = input("Enter your name:")
+print(f"Hello {name}")
+fav1 = input("What is your favorite animal:")
+fav2 = input("What is your favorite color:")
+fav3 = input("What is your favorite number:")
+print(f"Do you want a {fav2} {fav1} with {fav3} legs?")
