@@ -17,4 +17,12 @@ print(txt)
 txt = f"The price is {20 * 59} dollars"
 print(txt)
 
+#iteration
+mytuple = ("apple", "banana", "cherry")
+myit = iter(mytuple)
+
+print(next(myit))
+print(next(myit))
+print(next(myit))
+
 

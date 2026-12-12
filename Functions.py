@@ -222,3 +222,22 @@ def countdown(n):
     countdown(n - 1)
 
 countdown(5)
+
+# finding maximum using recursion
+def find_max(numbers):
+  if len(numbers) == 1:
+    return numbers[0]
+  else:
+    max_of_rest = find_max(numbers[1:])
+    return numbers[0] if numbers[0] > max_of_rest else max_of_rest
+
+my_list = [3, 7, 2, 9, 1]
+print(find_max(my_list))
+
+#range function
+for n in range(0, 100):
+    print(n) # Output: 0 to 99
+
+r = range(0, 10, 2) 
+print(len(r))  # Output: 5
+
